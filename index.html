@@ -1,0 +1,1324 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>老师把自己当做奖励给学生｜成长陪伴式教育品牌</title>
+  <meta name="description" content="成长陪伴式教育品牌「启明伴学」倡导老师把自己当做奖励给学生，以真诚陪伴、课堂激励与成长记录激发学生内驱力，让每一次进步都被看见。">
+  <meta name="theme-color" content="#1d3f6e">
+  <meta property="og:title" content="老师把自己当做奖励给学生｜成长陪伴式教育品牌">
+  <meta property="og:description" content="启明伴学相信老师把自己当做奖励给学生，是最好的教育礼物。以陪伴、激励与成长记录，帮助孩子建立自信与内驱力。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.qimingbanxue.example/">
+  <link rel="canonical" href="https://www.qimingbanxue.example/">
+  <style>
+    :root {
+      --brand: #1d3f6e;
+      --brand-soft: #e8eef7;
+      --brand-deep: #132a4a;
+      --accent: #e07a3f;
+      --accent-soft: #fbe9de;
+      --ink: #1f2a36;
+      --muted: #5c6a7a;
+      --line: #d8e0ea;
+      --bg: #f5f8fc;
+      --card: #ffffff;
+      --radius: 16px;
+      --shadow: 0 12px 32px rgba(19, 42, 74, 0.08);
+      --maxw: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.75;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+
+    a { color: var(--brand); text-decoration: none; transition: color .2s ease; }
+    a:hover, a:focus-visible { color: var(--accent); }
+
+    :focus-visible {
+      outline: 3px solid rgba(224, 122, 63, .55);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    .wrap {
+      width: min(92%, var(--maxw));
+      margin-inline: auto;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      background: var(--brand);
+      color: #fff;
+      padding: .6rem 1rem;
+      z-index: 200;
+      border-radius: 0 0 8px 0;
+    }
+    .skip-link:focus { left: 0; }
+
+    /* ---------- Header ---------- */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(245, 248, 252, .92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: .75rem 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: .65rem;
+      font-weight: 800;
+      letter-spacing: .02em;
+      color: var(--brand-deep);
+      font-size: 1.1rem;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, var(--brand), #2f5f9e);
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 800;
+      flex: none;
+    }
+
+    .brand small {
+      display: block;
+      font-weight: 500;
+      font-size: .7rem;
+      color: var(--muted);
+      letter-spacing: .12em;
+    }
+
+    .nav-toggle {
+      display: inline-flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fff;
+      cursor: pointer;
+      padding: 10px;
+    }
+    .nav-toggle span {
+      display: block;
+      height: 2px;
+      background: var(--brand-deep);
+      border-radius: 2px;
+      transition: transform .2s ease, opacity .2s ease;
+    }
+    .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .site-nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.35rem;
+      margin: 0;
+      padding: 0;
+      align-items: center;
+    }
+
+    .site-nav a {
+      color: var(--ink);
+      font-size: .95rem;
+      font-weight: 500;
+      padding: .35rem .1rem;
+      border-bottom: 2px solid transparent;
+    }
+    .site-nav a:hover, .site-nav a:focus-visible {
+      color: var(--brand);
+      border-bottom-color: var(--accent);
+    }
+
+    .nav-cta {
+      display: inline-block;
+      background: var(--brand);
+      color: #fff !important;
+      padding: .55rem 1.1rem;
+      border-radius: 999px;
+      font-weight: 600;
+      border-bottom: none !important;
+    }
+    .nav-cta:hover, .nav-cta:focus-visible {
+      background: var(--accent);
+      color: #fff !important;
+    }
+
+    @media (max-width: 860px) {
+      .nav-toggle { display: inline-flex; }
+      .site-nav {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100%;
+        background: #fff;
+        border-bottom: 1px solid var(--line);
+        box-shadow: var(--shadow);
+        display: none;
+        padding: .8rem 0;
+      }
+      .site-nav.is-open { display: block; }
+      .site-nav ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        width: min(92%, var(--maxw));
+        margin-inline: auto;
+      }
+      .site-nav li { border-top: 1px solid var(--line); }
+      .site-nav a { display: block; padding: .85rem .25rem; border-bottom: none; }
+      .site-nav .nav-cta { text-align: center; margin: .6rem 0 .3rem; }
+    }
+
+    @media (min-width: 861px) {
+      .nav-toggle { display: none; }
+      .site-nav { display: block !important; }
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(2.5rem, 6vw, 5rem) 0 clamp(2.5rem, 5vw, 4rem);
+      background:
+        radial-gradient(1200px 420px at 80% -10%, rgba(224,122,63,.16), transparent 60%),
+        radial-gradient(900px 380px at -10% 10%, rgba(29,63,110,.12), transparent 60%),
+        linear-gradient(180deg, #eef3fa 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: clamp(1.5rem, 4vw, 3.5rem);
+      align-items: center;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-media { order: -1; }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-radius: 999px;
+      padding: .3rem .85rem;
+      margin-bottom: 1.1rem;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 4.2vw, 3rem);
+      line-height: 1.22;
+      color: var(--brand-deep);
+      margin: 0 0 1rem;
+      letter-spacing: .01em;
+    }
+
+    .hero-lead {
+      font-size: clamp(1rem, 1.4vw, 1.12rem);
+      color: var(--muted);
+      max-width: 42rem;
+      margin: 0 0 1.6rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .8rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .4rem;
+      padding: .85rem 1.5rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: .95rem;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease, color .2s ease;
+      font-family: inherit;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--brand); color: #fff; box-shadow: 0 8px 20px rgba(29,63,110,.22); }
+    .btn-primary:hover { background: var(--brand-deep); color: #fff; }
+    .btn-ghost { background: #fff; color: var(--brand); border-color: var(--line); }
+    .btn-ghost:hover { border-color: var(--brand); color: var(--brand-deep); }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      max-width: 34rem;
+    }
+    .hero-stats div {
+      background: rgba(255,255,255,.72);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: .7rem .9rem;
+    }
+    .hero-stats strong {
+      display: block;
+      font-size: 1.25rem;
+      color: var(--brand);
+      line-height: 1.2;
+    }
+    .hero-stats span { font-size: .78rem; color: var(--muted); }
+
+    .hero-media {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255,255,255,.8);
+    }
+    .hero-media img { width: 100%; aspect-ratio: 4 / 3.2; object-fit: cover; }
+    .hero-media figcaption {
+      position: absolute;
+      left: .85rem;
+      bottom: .85rem;
+      right: .85rem;
+      background: rgba(19, 42, 74, .82);
+      color: #f2f6fb;
+      font-size: .78rem;
+      padding: .55rem .8rem;
+      border-radius: 10px;
+      backdrop-filter: blur(6px);
+    }
+
+    /* ---------- Section basics ---------- */
+    section { padding: clamp(2.5rem, 5vw, 4.5rem) 0; }
+    .section-head { max-width: 46rem; margin-bottom: 2rem; }
+    .section-head h2 {
+      font-size: clamp(1.4rem, 2.6vw, 2.05rem);
+      color: var(--brand-deep);
+      margin: 0 0 .6rem;
+      line-height: 1.3;
+    }
+    .section-head p { color: var(--muted); margin: 0; }
+
+    .alt-band { background: #fff; border-block: 1px solid var(--line); }
+
+    /* ---------- Pillars ---------- */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.2rem;
+    }
+    @media (max-width: 900px) { .pillars { grid-template-columns: 1fr; } }
+
+    .pillar-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: 0 4px 14px rgba(19,42,74,.04);
+      transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    }
+    .pillar-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+      border-color: rgba(29,63,110,.28);
+    }
+    .pillar-icon {
+      width: 48px; height: 48px;
+      border-radius: 14px;
+      display: grid; place-items: center;
+      background: var(--brand-soft);
+      font-size: 1.3rem;
+      margin-bottom: .85rem;
+    }
+    .pillar-card h3 { margin: 0 0 .5rem; font-size: 1.08rem; color: var(--brand-deep); }
+    .pillar-card p { margin: 0; color: var(--muted); font-size: .93rem; }
+
+    /* ---------- Story / split ---------- */
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(1.5rem, 4vw, 3rem);
+      align-items: center;
+    }
+    @media (max-width: 880px) { .split { grid-template-columns: 1fr; } }
+
+    .split-media {
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+    .split-media img { aspect-ratio: 16 / 11; object-fit: cover; width: 100%; }
+
+    .split-body h2 { font-size: clamp(1.35rem, 2.4vw, 1.95rem); color: var(--brand-deep); margin: 0 0 .8rem; }
+    .split-body p { color: var(--muted); margin: 0 0 1rem; }
+    .split-body ul {
+      list-style: none;
+      padding: 0;
+      margin: 1.1rem 0 0;
+      display: grid;
+      gap: .65rem;
+    }
+    .split-body ul li {
+      padding-left: 1.65rem;
+      position: relative;
+      color: var(--ink);
+      font-size: .95rem;
+    }
+    .split-body ul li::before {
+      content: "✓";
+      position: absolute;
+      left: 0; top: 0;
+      width: 1.2rem; height: 1.2rem;
+      display: grid; place-items: center;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-radius: 6px;
+      font-size: .78rem;
+      font-weight: 800;
+      margin-top: .28rem;
+    }
+
+    /* ---------- Programs (filter + cards) ---------- */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .55rem;
+      margin-bottom: 1.6rem;
+    }
+    .filter-btn {
+      font-family: inherit;
+      font-size: .88rem;
+      padding: .48rem 1rem;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--muted);
+      cursor: pointer;
+      transition: all .2s ease;
+    }
+    .filter-btn:hover { border-color: var(--brand); color: var(--brand); }
+    .filter-btn.is-active {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .program-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.2rem;
+    }
+    @media (max-width: 980px) { .program-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 640px) { .program-grid { grid-template-columns: 1fr; } }
+
+    .program-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform .22s ease, box-shadow .22s ease;
+    }
+    .program-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+    .program-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+    .program-body { padding: 1.15rem 1.25rem 1.35rem; display: flex; flex-direction: column; gap: .45rem; flex: 1; }
+    .program-tag {
+      align-self: flex-start;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-radius: 999px;
+      padding: .18rem .6rem;
+    }
+    .program-body h3 { margin: .1rem 0 .2rem; font-size: 1.03rem; color: var(--brand-deep); }
+    .program-body p { margin: 0; color: var(--muted); font-size: .9rem; flex: 1; }
+    .program-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .5rem;
+      margin-top: .8rem;
+      padding-top: .8rem;
+      border-top: 1px dashed var(--line);
+      font-size: .8rem;
+      color: var(--muted);
+    }
+    .like-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .35rem;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--muted);
+      border-radius: 999px;
+      padding: .28rem .7rem;
+      font-size: .78rem;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all .2s ease;
+    }
+    .like-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .like-btn.is-liked { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 700; }
+    .like-btn .heart { font-size: .9rem; line-height: 1; }
+
+    .program-card.is-hidden { display: none; }
+
+    /* ---------- Testimonials ---------- */
+    .quotes {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.2rem;
+    }
+    @media (max-width: 820px) { .quotes { grid-template-columns: 1fr; } }
+
+    .quote-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--brand);
+      border-radius: 14px;
+      padding: 1.4rem 1.45rem;
+      transition: box-shadow .2s ease, transform .2s ease;
+    }
+    .quote-card:hover { box-shadow: var(--shadow); transform: translateY(-3px); }
+    .quote-card p { margin: 0 0 .9rem; color: var(--ink); font-size: .96rem; }
+    .quote-card footer {
+      display: flex; align-items: center; gap: .65rem;
+      font-size: .84rem; color: var(--muted);
+    }
+    .avatar {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: linear-gradient(135deg, #2f5f9e, #e07a3f);
+      color: #fff; display: grid; place-items: center;
+      font-weight: 800; font-size: .85rem; flex: none;
+    }
+    .quote-card footer strong { color: var(--brand-deep); font-weight: 700; }
+
+    /* ---------- FAQ ---------- */
+    .faq-list { display: grid; gap: .8rem; max-width: 52rem; }
+    .faq-item {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      font-family: inherit;
+      font-size: .98rem;
+      font-weight: 600;
+      color: var(--brand-deep);
+      background: transparent;
+      border: none;
+      padding: 1.05rem 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      cursor: pointer;
+    }
+    .faq-q .faq-icon {
+      flex: none;
+      width: 26px; height: 26px;
+      border-radius: 50%;
+      background: var(--brand-soft);
+      color: var(--brand);
+      display: grid; place-items: center;
+      font-size: 1rem;
+      transition: transform .25s ease, background .2s ease, color .2s ease;
+    }
+    .faq-q[aria-expanded="true"] .faq-icon { transform: rotate(45deg); background: var(--accent); color: #fff; }
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .3s ease;
+      padding: 0 1.2rem;
+    }
+    .faq-a p { margin: 0 0 1.05rem; color: var(--muted); font-size: .92rem; }
+
+    /* ---------- CTA band ---------- */
+    .cta-band {
+      background: linear-gradient(135deg, var(--brand-deep), #244d80);
+      color: #eaf1fa;
+      border-radius: 24px;
+      padding: clamp(1.8rem, 4vw, 3rem);
+      display: grid;
+      grid-template-columns: 1.4fr .6fr;
+      gap: 1.5rem;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+    @media (max-width: 800px) { .cta-band { grid-template-columns: 1fr; } }
+    .cta-band h2 { color: #fff; margin: 0 0 .6rem; font-size: clamp(1.3rem, 2.4vw, 1.9rem); }
+    .cta-band p { margin: 0; color: #c6d6ea; font-size: .95rem; }
+    .cta-actions { display: flex; flex-direction: column; gap: .7rem; }
+    .cta-actions .btn-ghost { background: rgba(255,255,255,.1); color: #fff; border-color: rgba(255,255,255,.35); }
+    .cta-actions .btn-ghost:hover { background: rgba(255,255,255,.2); color: #fff; }
+
+    /* ---------- Footer ---------- */
+    .site-footer {
+      background: #0f2138;
+      color: #b9c8da;
+      padding: 3rem 0 1.5rem;
+      font-size: .88rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(255,255,255,.1);
+    }
+    @media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; } }
+    .site-footer h3 {
+      color: #fff;
+      font-size: .92rem;
+      margin: 0 0 .9rem;
+      letter-spacing: .04em;
+    }
+    .site-footer p { margin: 0 0 .7rem; line-height: 1.7; }
+    .site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+    .site-footer a { color: #b9c8da; }
+    .site-footer a:hover, .site-footer a:focus-visible { color: #f3b48c; }
+    .footer-bottom {
+      display: flex; flex-wrap: wrap; gap: .8rem;
+      align-items: center; justify-content: space-between;
+      padding-top: 1.2rem; font-size: .8rem; color: #8fa2b8;
+    }
+
+    /* ---------- Toast ---------- */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 1.6rem;
+      transform: translate(-50%, 1.2rem);
+      background: #1f2a36;
+      color: #fff;
+      padding: .7rem 1.2rem;
+      border-radius: 999px;
+      font-size: .86rem;
+      box-shadow: 0 10px 28px rgba(0,0,0,.28);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .25s ease, transform .25s ease;
+      z-index: 300;
+      max-width: 90vw;
+      text-align: center;
+    }
+    .toast.is-show { opacity: 1; transform: translate(-50%, 0); }
+
+    /* ---------- Back to top ---------- */
+    .back-top {
+      position: fixed;
+      right: 1.1rem;
+      bottom: 1.1rem;
+      width: 46px; height: 46px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--brand);
+      font-size: 1.1rem;
+      display: grid; place-items: center;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: all .25s ease;
+      z-index: 250;
+    }
+    .back-top.is-show { opacity: 1; visibility: visible; transform: translateY(0); }
+    .back-top:hover { background: var(--brand); color: #fff; }
+
+    /* utility */
+    .visually-hidden {
+      position: absolute !important;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0 0 0 0);
+      white-space: nowrap; border: 0;
+    }
+
+    .muted-note { color: var(--muted); font-size: .85rem; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .001ms !important;
+        transition-duration: .001ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="启明伴学 返回顶部">
+        <span class="brand-mark" aria-hidden="true">启</span>
+        <span>启明伴学<small>成长陪伴式教育</small></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <ul>
+          <li><a href="#philosophy">教育理念</a></li>
+          <li><a href="#story">陪伴故事</a></li>
+          <li><a href="#programs">成长项目</a></li>
+          <li><a href="#voices">学员心声</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join" class="nav-cta">预约体验</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">启明伴学 · 内驱力教育实践</span>
+          <h1>老师把自己当做奖励给学生</h1>
+          <p class="hero-lead">
+            在启明伴学，我们相信最有力量的教育奖励并不是一枚贴纸或一份礼品，而是老师真诚地把自己当做奖励给学生——用专注的倾听、耐心的陪伴和及时的肯定，让学生在被看见的瞬间，找到持续向前的理由。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#join">预约成长体验课</a>
+            <a class="btn btn-ghost" href="#philosophy">了解教育理念</a>
+          </div>
+          <div class="hero-stats" role="list">
+            <div role="listitem"><strong>32 座</strong><span>城市陪伴学习中心</span></div>
+            <div role="listitem"><strong>96%</strong><span>学员愿意主动分享进步</span></div>
+            <div role="listitem"><strong>4.9 / 5</strong><span>家长课堂满意度评分</span></div>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1200&q=80" alt="老师俯身与学生面对面交流，耐心倾听学生讲述课堂想法" loading="eager" width="1200" height="960">
+          <figcaption>一次专注的对话，就是老师把自己当做奖励给学生的开始。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Philosophy -->
+    <section id="philosophy" aria-labelledby="philosophy-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="philosophy-title">为什么把老师作为奖励，比物质奖励更持久</h2>
+          <p>物质奖励容易随新鲜感消退，而老师把自己当做奖励给学生，给予的是关注、信任与陪伴，这份关系本身会沉淀为学生的内在动力。</p>
+        </div>
+
+        <div class="pillars">
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">🤝</div>
+            <h3>关系先于方法</h3>
+            <p>当老师把自己当做奖励给学生，学生会先感受到被尊重与被接纳。信任一旦建立，课堂上的每一次提问和练习都会变得更主动，学习方法也更容易被真正吸收。</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">🌱</div>
+            <h3>内驱力被唤醒</h3>
+            <p>奖励的核心不是交换，而是确认。老师把自己当做奖励给学生，用一对一的专注时间回应努力，学生便会把"我想做好"转化为"我愿意坚持"。</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">📚</div>
+            <h3>成长记录可见</h3>
+            <p>每一次陪伴式奖励都会被记录进成长档案：一次共读、一场复盘、一封进步信。老师把自己当做奖励给学生，让成长从看不见的感受，变成可回顾的证据。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story -->
+    <section id="story" class="alt-band" aria-labelledby="story-title">
+      <div class="wrap split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1100&q=80" alt="老师在教室里与学生围坐讨论，用陪伴式奖励鼓励学生表达观点" loading="lazy" width="1100" height="760">
+        </div>
+        <div class="split-body">
+          <h2 id="story-title">一间把陪伴当作奖励的教室</h2>
+          <p>
+            启明伴学的课堂有一个特别的约定：当学生完成一个阶段目标，可以选择"老师陪伴时间"作为奖励。老师把自己当做奖励给学生，陪学生拆一道题、读一本书、聊一次未来的方向。这种奖励没有价格，却常常被学生反复提起。
+          </p>
+          <p>
+            在一次次陪伴中，学生逐渐明白努力会被认真对待。我们把这套机制称为"伴学奖励循环"：设定小目标、获得陪伴奖励、复盘成长收获、再设定下一个目标。老师把自己当做奖励给学生，不是一句口号，而是每天发生在教室里的具体动作。
+          </p>
+          <ul>
+            <li>每节课预留 10 分钟一对一倾听时间</li>
+            <li>阶段目标达成后，兑换 30 分钟专属陪伴</li>
+            <li>每月一封由任课老师手写的进步信</li>
+            <li>成长档案同步给家长，形成家校共育闭环</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section id="programs" aria-labelledby="programs-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="programs-title">围绕"老师把自己当做奖励给学生"设计的成长项目</h2>
+          <p>不同年龄段的学生，需要不同形式的陪伴奖励。点击下方标签筛选适合的项目，看看哪一种陪伴方式更贴近你的孩子。</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="按学习者阶段筛选成长项目">
+          <button class="filter-btn is-active" data-filter="all" aria-pressed="true">全部项目</button>
+          <button class="filter-btn" data-filter="primary" aria-pressed="false">小学阶段</button>
+          <button class="filter-btn" data-filter="junior" aria-pressed="false">初中阶段</button>
+          <button class="filter-btn" data-filter="family" aria-pressed="false">亲子共学</button>
+        </div>
+
+        <div class="program-grid" id="programGrid">
+          <article class="program-card" data-category="primary">
+            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=80" alt="小学阶段学生在老师陪伴下阅读绘本，获得专属陪伴奖励" loading="lazy" width="800" height="500">
+            <div class="program-body">
+              <span class="program-tag">小学阶段</span>
+              <h3>伴读奖励时光</h3>
+              <p>把老师把自己当做奖励给学生落在每天 20 分钟共读里，孩子每完成一周阅读计划，即可兑换一次老师陪读与讨论时光。</p>
+              <div class="program-meta">
+                <span>每周 3 次 · 一对一</span>
+                <button class="like-btn" type="button" aria-pressed="false" aria-label="为伴读奖励时光点赞">
+                  <span class="heart" aria-hidden="true">♡</span><span class="like-count">128</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="program-card" data-category="junior">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="初中阶段学生与老师复盘学习计划，老师以陪伴作为奖励" loading="lazy" width="800" height="500">
+            <div class="program-body">
+              <span class="program-tag">初中阶段</span>
+              <h3>目标复盘对谈</h3>
+              <p>当学生完成阶段性学习目标，老师把自己当做奖励给学生，用一场 30 分钟复盘对谈梳理方法，帮助孩子建立自我管理节奏。</p>
+              <div class="program-meta">
+                <span>每月 2 次 · 深度对谈</span>
+                <button class="like-btn" type="button" aria-pressed="false" aria-label="为目标复盘对谈点赞">
+                  <span class="heart" aria-hidden="true">♡</span><span class="like-count">96</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="program-card" data-category="family">
+            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=80" alt="家长与孩子共同参与亲子共学活动，实践陪伴式奖励" loading="lazy" width="800" height="500">
+            <div class="program-body">
+              <span class="program-tag">亲子共学</span>
+              <h3>家庭陪伴工作坊</h3>
+              <p>把老师把自己当做奖励给学生的理念延伸到家庭：家长学习如何用专注陪伴代替物质交换，让鼓励在家里也持续发生。</p>
+              <div class="program-meta">
+                <span>每季度 1 期 · 小班</span>
+                <button class="like-btn" type="button" aria-pressed="false" aria-label="为家庭陪伴工作坊点赞">
+                  <span class="heart" aria-hidden="true">♡</span><span class="like-count">142</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="program-card" data-category="primary">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="小学生在老师陪伴下完成手工创作，获得鼓励与肯定" loading="lazy" width="800" height="500">
+            <div class="program-body">
+              <span class="program-tag">小学阶段</span>
+              <h3>小小成就发布会</h3>
+              <p>孩子完成一个小项目后，老师把自己当做奖励给学生，组织一场迷你发布会，请孩子当主角讲述成果，并给出具体而真诚的反馈。</p>
+              <div class="program-meta">
+                <span>每月 1 次 · 成果展示</span>
+                <button class="like-btn" type="button" aria-pressed="false" aria-label="为小小成就发布会点赞">
+                  <span class="heart" aria-hidden="true">♡</span><span class="like-count">177</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="program-card" data-category="junior">
+            <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=800&q=80" alt="初中生在图书馆与老师并肩学习，体验陪伴式成长奖励" loading="lazy" width="800" height="500">
+            <div class="program-body">
+              <span class="program-tag">初中阶段</span>
+              <h3>安静共学时段</h3>
+              <p>老师把自己当做奖励给学生，也可以是安静地坐在旁边一起读书。共学时段不讲课，只陪伴，用稳定的在场感帮助学生进入专注状态。</p>
+              <div class="program-meta">
+                <span>每周 1 次 · 共学陪伴</span>
+                <button class="like-btn" type="button" aria-pressed="false" aria-label="为安静共学时段点赞">
+                  <span class="heart" aria-hidden="true">♡</span><span class="like-count">83</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="program-card" data-category="family">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="家庭成员一起讨论成长计划，实践老师把自己当做奖励给学生的理念" loading="lazy" width="800" height="500">
+            <div class="program-body">
+              <span class="program-tag">亲子共学</span>
+              <h3>家校成长茶话会</h3>
+              <p>老师、家长与学生围坐交流，把老师把自己当做奖励给学生转化为家校共识：奖励不是交换条件，而是关系中的一份认真对待。</p>
+              <div class="program-meta">
+                <span>每学期 2 期 · 家校共育</span>
+                <button class="like-btn" type="button" aria-pressed="false" aria-label="为家校成长茶话会点赞">
+                  <span class="heart" aria-hidden="true">♡</span><span class="like-count">65</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Voices -->
+    <section id="voices" class="alt-band" aria-labelledby="voices-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="voices-title">学员与家长的陪伴笔记</h2>
+          <p>老师把自己当做奖励给学生，带来的改变常常体现在一些很小的瞬间。以下记录来自启明伴学的真实课堂观察与家长反馈。</p>
+        </div>
+
+        <div class="quotes">
+          <article class="quote-card">
+            <p>"以前孩子考得好，我们习惯给玩具当奖励。来到启明伴学之后，他更期待的是和老师一起读半小时书。老师把自己当做奖励给学生，让孩子觉得自己被认真对待。"</p>
+            <footer>
+              <span class="avatar" aria-hidden="true">林</span>
+              <span><strong>林妈妈</strong><br>三年级学员家长</span>
+            </footer>
+          </article>
+
+          <article class="quote-card">
+            <p>"我最喜欢的是复盘对谈。老师不急着给答案，而是一起把事情理清楚。那种被陪伴的感觉，比任何奖品都让人想继续努力。"</p>
+            <footer>
+              <span class="avatar" aria-hidden="true">周</span>
+              <span><strong>周同学</strong><br>初二年级学员</span>
+            </footer>
+          </article>
+
+          <article class="quote-card">
+            <p>"我们把这套陪伴式奖励带回家里，孩子开始主动记录每天的小进步。老师把自己当做奖励给学生，其实是在教孩子如何看见自己的成长。"</p>
+            <footer>
+              <span class="avatar" aria-hidden="true">陈</span>
+              <span><strong>陈爸爸</strong><br>亲子共学工作坊成员</span>
+            </footer>
+          </article>
+
+          <article class="quote-card">
+            <p>"在安静共学时段，老师就坐在旁边，不说话。起初我有点不习惯，后来发现那段时间效率特别高。原来被陪着，本身就是一种奖励。"</p>
+            <footer>
+              <span class="avatar" aria-hidden="true">许</span>
+              <span><strong>许同学</strong><br>初三年级学员</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="faq-title">关于陪伴式奖励的常见问题</h2>
+          <p>家长和学生最常问到的几个问题，我们整理在这里。点击标题即可展开查看回答。</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a1">
+              老师把自己当做奖励给学生，会不会让孩子过于依赖老师？
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" id="faq-a1">
+              <p>陪伴的目的是逐步放手。启明伴学的陪伴奖励会随学段推进调整频率与形式，从高频共读过渡到阶段性复盘，让学生在获得支持的同时练习独立规划。老师把自己当做奖励给学生，是帮助学生建立自我确认能力的过程。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a2">
+              这种奖励方式和传统的物质激励怎么配合？
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" id="faq-a2">
+              <p>我们不否定适度的物质激励，但建议把它放在次要位置。老师把自己当做奖励给学生，重点在于用专注时间回应努力，让成就感来自关系和成长本身，而不是来自交换。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a3">
+              家长如何在家延续这种陪伴式奖励？
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" id="faq-a3">
+              <p>可以从每天 15 分钟不被打扰的亲子对话开始，不评价、不打断，只倾听。启明伴学的家庭陪伴工作坊会提供具体的对话练习，帮助家长把老师把自己当做奖励给学生的理念迁移到家庭场景。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a4">
+              预约体验课之后会发生什么？
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" id="faq-a4">
+              <p>提交预约后，学习顾问会在一个工作日内联系确认时间，并根据学生的年级与学习情况匹配老师。体验课包含一次课堂互动和一次 20 分钟的一对一陪伴沟通，家长可同步了解成长档案的建立方式。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="join" aria-labelledby="join-title">
+      <div class="wrap">
+        <div class="cta-band">
+          <div>
+            <h2 id="join-title">让孩子体验一次"老师把自己当做奖励给学生"</h2>
+            <p>预约启明伴学成长体验课，获得一次专属陪伴沟通与一份个性化成长建议。我们相信，被认真对待的孩子，会更有勇气认真对待自己的未来。</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="#top" data-toast="预约通道已开启，请填写体验课信息">立即预约体验</a>
+            <button class="btn btn-ghost" type="button" data-toast="链接已复制，可分享给朋友">复制页面链接</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h3>启明伴学</h3>
+          <p>成长陪伴式教育品牌，专注把老师把自己当做奖励给学生落到每一节课堂、每一次对话与每一份成长记录里。</p>
+          <p>周一至周日 09:00—20:00<br>全国陪伴学习中心 32 座城市</p>
+        </div>
+        <div>
+          <h3>快速导航</h3>
+          <ul>
+            <li><a href="#philosophy">教育理念</a></li>
+            <li><a href="#story">陪伴故事</a></li>
+            <li><a href="#programs">成长项目</a></li>
+            <li><a href="#faq">常见问题</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>成长服务</h3>
+          <ul>
+            <li><a href="#programs">伴读奖励时光</a></li>
+            <li><a href="#programs">目标复盘对谈</a></li>
+            <li><a href="#programs">家庭陪伴工作坊</a></li>
+            <li><a href="#join">预约体验课</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>联系我们</h3>
+          <ul>
+            <li><a href="mailto:hello@qimingbanxue.example">hello@qimingbanxue.example</a></li>
+            <li><a href="tel:4008002026">400-800-2026</a></li>
+            <li><a href="#join">合作与投稿</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 启明伴学 保留所有权利</span>
+        <span>老师把自己当做奖励给学生 · 让每一次进步都被看见</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.qimingbanxue.example/#organization",
+        "name": "启明伴学",
+        "url": "https://www.qimingbanxue.example/",
+        "description": "成长陪伴式教育品牌，倡导老师把自己当做奖励给学生，以陪伴、激励与成长记录激发学生内驱力。",
+        "email": "hello@qimingbanxue.example",
+        "telephone": "400-800-2026",
+        "foundingDate": "2015",
+        "areaServed": "CN"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.qimingbanxue.example/#website",
+        "url": "https://www.qimingbanxue.example/",
+        "name": "启明伴学品牌官网",
+        "inLanguage": "zh-CN",
+        "publisher": { "@id": "https://www.qimingbanxue.example/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "老师把自己当做奖励给学生，会不会让孩子过于依赖老师？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "陪伴的目的是逐步放手。启明伴学的陪伴奖励会随学段推进调整频率与形式，从高频共读过渡到阶段性复盘，让学生在获得支持的同时练习独立规划。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "这种奖励方式和传统的物质激励怎么配合？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "我们不否定适度的物质激励，但建议把它放在次要位置。老师把自己当做奖励给学生，重点在于用专注时间回应努力，让成就感来自关系和成长本身。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "家长如何在家延续这种陪伴式奖励？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以从每天 15 分钟不被打扰的亲子对话开始，不评价、不打断，只倾听。家庭陪伴工作坊会提供具体的对话练习。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* ---------- 移动端导航折叠 ---------- */
+      var navToggle = document.getElementById("navToggle");
+      var siteNav = document.getElementById("siteNav");
+
+      function closeNav() {
+        if (!siteNav || !navToggle) return;
+        siteNav.classList.remove("is-open");
+        navToggle.setAttribute("aria-expanded", "false");
+        navToggle.setAttribute("aria-label", "展开导航菜单");
+      }
+
+      if (navToggle && siteNav) {
+        navToggle.addEventListener("click", function () {
+          var open = siteNav.classList.toggle("is-open");
+          navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+          navToggle.setAttribute("aria-label", open ? "收起导航菜单" : "展开导航菜单");
+        });
+
+        siteNav.addEventListener("click", function (e) {
+          if (e.target.closest("a")) closeNav();
+        });
+
+        window.addEventListener("resize", function () {
+          if (window.innerWidth > 860) closeNav();
+        });
+      }
+
+      /* ---------- Toast ---------- */
+      var toast = document.getElementById("toast");
+      var toastTimer = null;
+
+      function showToast(message) {
+        if (!toast) return;
+        toast.textContent = message;
+        toast.classList.add("is-show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove("is-show");
+        }, 2200);
+      }
+
+      /* ---------- 卡片点赞 ---------- */
+      document.querySelectorAll(".like-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var countEl = btn.querySelector(".like-count");
+          var heart = btn.querySelector(".heart");
+          if (!countEl) return;
+
+          var current = parseInt(countEl.textContent, 10) || 0;
+          var liked = btn.getAttribute("aria-pressed") === "true";
+
+          if (liked) {
+            countEl.textContent = String(Math.max(0, current - 1));
+            btn.setAttribute("aria-pressed", "false");
+            btn.classList.remove("is-liked");
+            if (heart) heart.textContent = "♡";
+          } else {
+            countEl.textContent = String(current + 1);
+            btn.setAttribute("aria-pressed", "true");
+            btn.classList.add("is-liked");
+            if (heart) heart.textContent = "♥";
+            showToast("已点赞，感谢你的认可");
+          }
+        });
+      });
+
+      /* ---------- 项目筛选 ---------- */
+      var filterBtns = Array.prototype.slice.call(document.querySelectorAll(".filter-btn"));
+      var programCards = Array.prototype.slice.call(document.querySelectorAll(".program-card"));
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var filter = btn.getAttribute("data-filter") || "all";
+
+          filterBtns.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle("is-active", active);
+            b.setAttribute("aria-pressed", active ? "true" : "false");
+          });
+
+          programCards.forEach(function (card) {
+            var category = card.getAttribute("data-category");
+            var show = filter === "all" || category === filter;
+            card.classList.toggle("is-hidden", !show);
+          });
+
+          if (filter !== "all") {
+            var map = { primary: "小学阶段", junior: "初中阶段", family: "亲子共学" };
+            showToast("已筛选：" + (map[filter] || "全部项目"));
+          } else {
+            showToast("已显示全部成长项目");
+          }
+        });
+      });
+
+      /* ---------- FAQ 折叠 ---------- */
+      document.querySelectorAll(".faq-q").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var expanded = btn.getAttribute("aria-expanded") === "true";
+          var panelId = btn.getAttribute("aria-controls");
+          var panel = panelId ? document.getElementById(panelId) : null;
+
+          btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+          if (!panel) return;
+
+          if (expanded) {
+            panel.style.maxHeight = "0px";
+          } else {
+            panel.style.maxHeight = panel.scrollHeight + "px";
+          }
+        });
+      });
+
+      /* 窗口尺寸变化时，重算已展开面板高度 */
+      window.addEventListener("resize", function () {
+        document.querySelectorAll(".faq-q[aria-expanded='true']").forEach(function (btn) {
+          var panel = document.getElementById(btn.getAttribute("aria-controls"));
+          if (panel) panel.style.maxHeight = panel.scrollHeight + "px";
+        });
+      });
+
+      /* ---------- 复制链接 / 通用 toast 按钮 ---------- */
+      document.querySelectorAll("[data-toast]").forEach(function (el) {
+        el.addEventListener("click", function (event) {
+          var message = el.getAttribute("data-toast") || "";
+
+          if (el.textContent.indexOf("复制") !== -1) {
+            event.preventDefault();
+            var url = window.location.href;
+            var done = function () { showToast(message || "链接已复制"); };
+            var fail = function () { showToast("复制失败，请手动复制地址栏链接"); };
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(url).then(done).catch(function () {
+                fallbackCopy(url) ? done() : fail();
+              });
+            } else {
+              fallbackCopy(url) ? done() : fail();
+            }
+            return;
+          }
+
+          if (message) showToast(message);
+        });
+      });
+
+      function fallbackCopy(text) {
+        try {
+          var area = document.createElement("textarea");
+          area.value = text;
+          area.setAttribute("readonly", "");
+          area.style.position = "fixed";
+          area.style.opacity = "0";
+          document.body.appendChild(area);
+          area.select();
+          var ok = document.execCommand("copy");
+          document.body.removeChild(area);
+          return ok;
+        } catch (err) {
+          return false;
+        }
+      }
+
+      /* ---------- 回到顶部 ---------- */
+      var backTop = document.getElementById("backTop");
+      if (backTop) {
+        window.addEventListener("scroll", function () {
+          if (window.pageYOffset > 480) {
+            backTop.classList.add("is-show");
+          } else {
+            backTop.classList.remove("is-show");
+          }
+        }, { passive: true });
+
+        backTop.addEventListener("click", function () {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      /* ---------- 图片加载失败兜底 ---------- */
+      document.querySelectorAll("img").forEach(function (img) {
+        img.addEventListener("error", function () {
+          img.style.background = "linear-gradient(135deg,#e8eef7,#fbe9de)";
+          img.style.minHeight = "180px";
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
